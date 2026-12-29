@@ -80,3 +80,12 @@ You can modify the tile set by changing the `defaultTileSet` in `truchet.js`. By
 
 - Encourage exploration of how simple algorithms can produce a vast array of patterns and outputs.
 - Create their own `tileGenerators` and `tileSets` to expand the variety of Truchet tiles.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `tileGenerators.js` | Source code |
+| `tileGeneratorsByMe.js` | Source code |
+| `truchet.js` | Source code |
+| `truchetMain.js` | Source code |
